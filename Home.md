@@ -1,5 +1,5 @@
 Welcome to the Jovian wiki.
 
 Here you'll find:
-- [Installation instructions](../Installation-Instructions)
+- [Installation Instructions](../Installation-Instructions)
 - [FAQ](../Frequently-Asked-Questions)
