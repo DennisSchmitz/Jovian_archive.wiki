@@ -16,3 +16,10 @@ Yes. Although we focus on patient-privacy since it was developed for clinical sa
 ### How can some scaffolds still be assigned to `Homo sapiens`? I thought Jovian removed human data?
 The human genome is a consensus genome built from many individuals from around the globe. It does not capture all diversity in the human gene pool and therefore cannot completely remove all human data. You can improve this by selecting a reference genome that is closer to your target population, e.g. if you sequence mainly Dutch samples, the [GoNL genome](http://www.nlgenome.nl/) might be better suited. 
 ***
+### Why does installing the pipeline take so long?
+See answer below.
+### Why do you have to install the software for every analysis?
+The answer to both these questions is the same; it is a consequence of making the analysis replicate-able and reproducible. Briefly, for the different analysis steps in the pipeline, disparate virtual environments are created and they take some time to build. Since these virtual environments are created using hard-coded recipes, we know which software was used, and users can easily revert to this environment using the Jovian Git hash (unique methodological fingerprint). Thereby allowing users to replicate your own (old) results or allowing other groups to reproduce your results (if you share the raw data with them). This also allows us developers to easily validate analyses, track and fix bugs and compare results between versions.
+
+Therefore, we recommend installing Jovian in a fixed location and only specifying different input directories. Once an analysis is finished, you can archive the results using `bash jovian --archive` and transfer them to back-up systems for long-term storage.
+***
