@@ -23,6 +23,6 @@ The answer to both these questions is the same; it is a consequence of making th
 
 Therefore, we recommend installing Jovian in a fixed location and only specifying different input directories. Once an analysis is finished, you can archive the results using `bash jovian --archive` and transfer them to back-up systems for long-term storage.
 ***
-### In the scaffold viewer and the minority variant table the DoC values of forward and reverse orientated reads do not add up to the value reported in the "Total_depth_of_coverage" column.
+### In the scaffold viewer and the minority variant table, the DoC values of forward and reverse orientated reads do not add up to the value reported in the "Total_depth_of_coverage" column.
 Correct, please see [this link](https://www.biostars.org/p/46361/) for an explanation.
 ***
