@@ -97,7 +97,7 @@ _We suggest the latest human genome because Jovian is intended for clinical samp
 - When you run a Jovian analysis, update the pathing information to your cleaned and bowtie2 indexed `genome.fa` file in `profile/pipeline_parameters.yaml`.   
 
 # Generate a Jupyter Notebook user profile  
-Run `jovian --configure-jupyter` and when it asks about overwriting default config reply `y` and press `enter`.  
+Run `bash jovian --configure-jupyter` and when it asks about overwriting default config reply `y` and press `enter`.  
 
 ## Starting the Jupyter Notebook server process  
 A Jupyter Notebook server process can be started with the command `bash jovian --start-jupyter`.  
