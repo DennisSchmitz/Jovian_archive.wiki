@@ -4,6 +4,7 @@
 
 
 **Table of contents**  
+- [Requirements](Requirements)
 - [Installation Instructions](Installation-Instructions)
 - [Example Jovian report](Example-Jovian-report)
 - [FAQ](Frequently-Asked-Questions)
