@@ -82,4 +82,4 @@ However, it has limitations since several things are out-of-scope for Jovian to 
 
 ___
 
-![Jovian_rulegraph.png](../assets/images/rulegraph_Jovian.png?raw=true)
+![Jovian_rulegraph.png](https://github.com/DennisSchmitz/Jovian/blob/assets/images/rulegraph_Jovian.png?raw=true)
