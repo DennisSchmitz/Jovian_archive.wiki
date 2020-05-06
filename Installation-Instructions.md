@@ -6,7 +6,7 @@ ___
 
 # Jovian installation  
 
-- Navigate to a directory where you want to analyse your datasets and download the pipeline via `git clone https://github.com/DennisSchmitz/Jovian.git`. Navigate to this folder via `cd Jovian`.  
+- Download `jovian` using `git clone https://github.com/DennisSchmitz/Jovian.git name_of_target_folder`. Navigate to this newly made folder `cd name_of_target_folder`.  
 
 ## Database installation
 
@@ -32,8 +32,7 @@ For more information about (periodic automated) database updates see [here](#Upd
 
 ## Jovian configuration and dependency installation
 
-- Jovian uses `BLAST` which requires a hidden file in your home directory, named `~/.ncbirc`, that contains the location to the locally downloaded NCBI `NT` and `TaxDB` databases. An example `~/.ncbirc` file can be found [here](https://github.com/DennisSchmitz/Jovian/blob/master/files/.ncbirc), copy this file to your home directory and update the path as you have configured it [above](#Database-installation)).  
-- Now install all `Jovian` dependencies via command `bash jovian --install-dependencies` or `bash jovian -ic`. You will get questions listed below. Update the paths as you specified [above](#Database-installation).  
+- Install all `Jovian` dependencies via command `bash jovian --install-dependencies` or `bash jovian -ic`. You will get the questions listed below. Update the paths as you specified [above](#Database-installation).  
 
 **_You will only have to answer these questions once. The answers will be stored in `json` format in `~/.jovian_installchoice_db` and `~/.jovian_installchoice_compmode`. Please note that the prompts allow tab-completion of paths._**  
 
@@ -82,7 +81,6 @@ It is important to use the `Jovian_helper` environment while updating the databa
 
 - Updating the BLAST databases (NT, NR and Taxdb)
     - NT:       `cd [NT_database_location]; perl ${CONDA_PREFIX}/bin/update_blastdb.pl --decompress nt`
-    - NR:       `cd [NR_database_location]; perl ${CONDA_PREFIX}/bin/update_blastdb.pl --decompress nr`
     - Taxdb:    `cd [Taxdb_database_location]; perl ${CONDA_PREFIX}/bin/update_blastdb.pl --decompress taxdb`
 - Updating the NCBI new_taxdump database
     - run the commands in the following snippet:  
