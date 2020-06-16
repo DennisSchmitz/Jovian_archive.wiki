@@ -26,3 +26,13 @@ Therefore, we recommend installing Jovian in a fixed location and only specifyin
 ### In the scaffold viewer and the minority variant table, the DoC values of forward and reverse orientated reads do not add up to the value reported in the "Total_depth_of_coverage" column.
 Correct, please see [this link](https://www.biostars.org/p/46361/) for an explanation.
 ***
+
+### About the versions of Jovian
+Jovian versions are released as `x.y.z`
+- `x` will be the major version number. This number will be only involved in *really* significant changes to the project.
+  Normally, a change in the major version number also means there might be a conflict in backwards compatibility. This is something we intend to avoid. Though we cannot guarantee it, we will try to make future versions as compatible as possible with earlier releases.
+- `y` will be the minor version number. This number will be used for our normal release cycle of *"anything that is larger than a simple patch"*. This number encompasses everything between larger-than-usual patches and large changes in functionalities of Jovian. Most, if not all, of our current plans will be released under this number.  
+This number ranges from 0 to 99.
+- `z` will be the build/patch number. This number will be used for quick bugfixes and small changes that do not have a *significant* impact on the actual analysis workflow(s). In some cases we might append this number with an alphabetical letter for sub-versioning. As an example: `1.0.01a`  
+This number may range from 0 to 999.
+
